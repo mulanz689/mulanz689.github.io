@@ -24,7 +24,7 @@
     <article class="article-shell wrap">
       <a class="back-link" href="{{ '/blog/' | relative_url }}">← All posts</a>
       <header class="article-header">
-        <p class="eyebrow">Research notes</p>
+        <p class="eyebrow">{{ page.eyebrow | default: "Research notes" }}</p>
         <h1 class="article-title">{{ page.title }}</h1>
         <p class="article-date">{{ page.date | date: "%B %-d, %Y" }}</p>
         {% if page.description %}<p class="article-deck">{{ page.description }}</p>{% endif %}
