@@ -3,7 +3,15 @@ layout: post
 title: "Who Decides What We Think About?"
 date: 2026-11-30
 description: "Some thoughts on human–AI collaboration."
+eyebrow: "Research Stories"
 ---
+
+<figure>
+  <img src="{{ '/assets/research-stories-who-decides.webp' | relative_url }}"
+       alt="A four-panel strip under the masthead &quot;RESEARCH COMICS&quot; and the headline &quot;WHO DECIDES WHAT WE THINK ABOUT?&quot;: a schoolgirl writing at a desk beside a smiling tin robot, the blackboard behind them reading &quot;algebra practice&quot; and &quot;2x + 4 = 12&quot; and two papers lying in front of her marked &quot;PRACTICE WORKSHEET&quot; with a green &quot;+48%&quot; over rows of ticks and &quot;EXAM - NO ROBOT&quot; with a red &quot;-17%&quot; over rows of crosses, captioned &quot;Practice: 48% better. Exam without AI: 17% worse.&quot;; three writers at typewriter desks each holding up a near-identical sheet headed &quot;SHORT STORY&quot;, small robots seated at the keyboards beside them, captioned &quot;Everyone more creative. Everyone more alike.&quot;; a tall robot standing over an office desk heaped with pages stamped &quot;APPROVED&quot; in red while a tired man rests his chin on his hand next to the rubber stamp, a wall calendar reading &quot;1955&quot; behind him, captioned &quot;The human stayed in the loop. The loop did the thinking.&quot;; and a woman in glasses gazing up at a glowing question mark she holds aloft, beside a machine labelled &quot;ANSWER-DISPENSER &middot; MODEL 9&quot; extruding a thick stack of pages headed &quot;READY-MADE ANSWERS&quot;, captioned &quot;Don't just solve my problems. Help me imagine new ones.&quot;"
+       width="1920" height="1280" loading="eager">
+  <figcaption>The four findings behind this essay. In the first panel, the 48% and 17% figures come from a conventional chatbot interface; a more carefully designed tutoring interface largely removed the negative effect. Illustration for Research Stories.</figcaption>
+</figure>
 
 This essay grew out of a discussion about AI detection. The original question was whether we could distinguish human intellectual contributions from those of AI. If two people produce equally impressive work with AI assistance, what can we infer about what either of them actually understands?
 
