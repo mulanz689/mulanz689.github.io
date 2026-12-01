@@ -37,6 +37,8 @@ Sometimes the most valuable response from AI is not the best answer to a questio
 
 Human thinking is shaped by experience, culture, and disciplinary training. Language models have different constraints. An unexpected analogy or even a flawed explanation can trigger a productive line of reasoning. The intellectual value of an AI response lies partly in the thinking it provokes.
 
+The influence also runs in the other direction. Gupta et al. (2026) found that changes in how information is presented can substantially affect language models' reasoning performance, even when the underlying problem remains unchanged. This suggests that human–AI collaboration is not simply a combination of two fixed sets of capabilities. How we interact with AI affects its performance, just as its responses can affect how we think. The interaction itself deserves to be studied.
+
 But there is a catch. Doshi and Hauser (2024) found that AI assistance improved the evaluated creativity of individual short stories while making stories more similar across writers.
 
 Padmakumar and He (2024) found a more specific effect: writing with InstructGPT significantly reduced content diversity, whereas writing with the base GPT-3 model did not produce a statistically significant reduction. The increased similarity came primarily from the model's contributions.
@@ -75,13 +77,14 @@ This has implications for the future of work. Designing an AI system increasingl
 
 A model optimized to anticipate what I want is not necessarily the model that will help me discover something I did not know to ask for.
 
-We are getting better at measuring what AI can do. We know much less about how interacting with AI changes what humans can do. I think understanding that relationship is essential to designing AI systems that create lasting value.
+Rather than asking only how intelligent AI systems can become, we should also ask how the interaction between humans and AI shapes the cognitive capabilities of both.
 
 * * *
 
 ### Selected reading
 
 - Bastani et al. (2025). [Generative AI without guardrails can harm learning](https://doi.org/10.1073/pnas.2422633122). *PNAS*.
+- Gupta, A., Liu, S., &amp; Zou, J. (2026). [Extraneous Cognitive Load in Large Language Models](https://arxiv.org/abs/2611.33197). *NeurIPS 2026*.
 - Doshi &amp; Hauser (2024). [Generative AI enhances individual creativity but reduces the collective diversity of novel content](https://doi.org/10.1126/sciadv.adn5290). *Science Advances*.
 - Padmakumar &amp; He (2024). [Does Writing with Language Models Reduce Content Diversity?](https://arxiv.org/abs/2309.05196). *ICLR*.
 - Hosanagar &amp; Ahn (2026). [Designing human and generative AI collaboration: Trade-offs in productivity, satisfaction, and creative diversity](https://academic.oup.com/pnasnexus/article/5/11/pgag353/9025436). *PNAS Nexus*.
