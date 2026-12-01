@@ -75,7 +75,7 @@ This has implications for the future of work. Designing an AI system increasingl
 
 A model optimized to anticipate what I want is not necessarily the model that will help me discover something I did not know to ask for.
 
-We are getting better at building machines that solve our problems. I am interested in whether we can build machines that expand the kinds of problems we are capable of imagining.
+We are getting better at measuring what AI can do. We know much less about how interacting with AI changes what humans can do. I think understanding that relationship is essential to designing AI systems that create lasting value.
 
 * * *
 
@@ -85,5 +85,3 @@ We are getting better at building machines that solve our problems. I am interes
 - Doshi &amp; Hauser (2024). [Generative AI enhances individual creativity but reduces the collective diversity of novel content](https://doi.org/10.1126/sciadv.adn5290). *Science Advances*.
 - Padmakumar &amp; He (2024). [Does Writing with Language Models Reduce Content Diversity?](https://arxiv.org/abs/2309.05196). *ICLR*.
 - Hosanagar &amp; Ahn (2026). [Designing human and generative AI collaboration: Trade-offs in productivity, satisfaction, and creative diversity](https://academic.oup.com/pnasnexus/article/5/11/pgag353/9025436). *PNAS Nexus*.
-
-*This essay explores open research questions. Its ideas were developed through human–AI discussion.*
