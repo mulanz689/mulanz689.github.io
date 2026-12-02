@@ -80,5 +80,3 @@ As AI becomes more capable, I think we should be asking a question that receives
 - Hosanagar & Ahn (2026). [Designing human and generative AI collaboration](https://doi.org/10.1093/pnasnexus/pgag353). *PNAS Nexus*.
 - Sharma et al. (2024). [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548). *ICLR*.
 - Bastani et al. (2025). [Generative AI without guardrails can harm learning](https://doi.org/10.1073/pnas.2422633122). *PNAS*.
-
-*This essay explores open research questions. Its ideas were developed through human–AI discussion.*
