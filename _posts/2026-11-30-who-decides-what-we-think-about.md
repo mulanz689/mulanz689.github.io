@@ -22,7 +22,7 @@ A 2024 meta-analysis by Vaccaro, Almaatouq, and Malone found that human–AI tea
 
 Even the performance of a language model depends on the conditions under which it reasons. Gupta et al. (2026) showed that reorganizing information without changing the underlying problem could substantially affect model accuracy. One contribution humans make to collaborative work, therefore, is shaping the conditions under which AI exercises its capabilities.
 
-There is also evidence that AI can change the boundaries of human expertise in practice. In a field experiment involving 791 professionals at Procter & Gamble, Dell’Acqua et al. (2026) found that individuals working with AI could match the performance of conventional human teams. AI also helped professionals bridge disciplinary boundaries: employees with commercial backgrounds produced more technically informed proposals, while those with technical backgrounds incorporated more commercial considerations.
+There is also evidence that AI can help people work beyond the boundaries of their existing expertise. In a field experiment involving 791 professionals at Procter & Gamble, Dell’Acqua et al. (2026) found that individuals working with AI could match the performance of conventional human teams. AI helped professionals bridge disciplinary boundaries: employees with commercial backgrounds produced more technically informed proposals, while those with technical backgrounds incorporated more commercial considerations.
 
 What interests me is how far this complementarity can go. Consider a researcher with a bold intuition but insufficient knowledge to assess its scientific potential. AI can connect that intuition to existing theories, identify relevant evidence, and help develop it into a testable research question. The researcher, in turn, can challenge speculative connections, introduce practical constraints, and direct the model's attention toward the most consequential uncertainties.
 
@@ -34,23 +34,21 @@ Most AI benchmarks begin with a predefined problem. Scientific discovery often b
 
 This perspective raises a question about alignment. An AI system can faithfully follow human instructions without being an effective intellectual partner. In research, I would want a model that understands my intentions but can also recognize weaknesses in my reasoning, introduce unfamiliar perspectives, and help develop ideas that I have not yet fully articulated.
 
-Hosanagar and Ahn (2026) offer an example of why the nature of human participation matters. In their creative writing experiment, arrangements in which AI led the creative process and humans primarily approved or rejected its work produced lower-quality stories and less collective creative diversity than arrangements preserving greater human creative involvement.
+Hosanagar and Ahn (2026) offer an example of why the nature of human participation matters. In their creative writing experiment, arrangements in which AI led the creative process and humans primarily approved or rejected its work produced lower-quality stories and less collective creative diversity than arrangements preserving greater human creative involvement. Giving humans final approval was not sufficient to capture the value of their creative contributions.
 
-Giving humans final approval is not sufficient to capture the value of human intelligence. At the same time, an AI that readily agrees with its human partner risks reinforcing existing assumptions. Research on sycophancy has already shown that language models can favor agreement with users over truthful responses (Sharma et al., 2024).
+At the same time, an AI that readily agrees with its human partner risks reinforcing existing assumptions. Research on sycophancy has shown that language models can favor agreement with users over truthful responses (Sharma et al., 2024). Yet disagreement alone does not make AI a better collaborator. The challenge is to understand when following a direction, contributing an independent perspective, or challenging an assumption creates the most value. This depends on the task, the available evidence, and what each participant brings to the interaction.
 
-The challenge is to determine when agreement, independent analysis, or constructive disagreement contributes most to the shared objective. This depends on the task, the available evidence, and what each participant brings to the interaction. I see this as an additional design objective for collaborative AI, beyond following instructions and respecting human constraints.
-
-A good cognitive partner should help us make better use of what we know while exposing us to possibilities we would otherwise overlook.
+I see this as an additional objective for collaborative AI design. Beyond respecting human intentions and constraints, an effective cognitive partner should help us realize our goals, develop ideas that are not yet fully formed, and, when there is good reason, reconsider the goals themselves.
 
 ## Work is also training
 
 Two researchers might produce equally impressive papers with AI assistance, yet one develops a substantially deeper understanding of the subject while the other does not. Their outputs are comparable; the capabilities they bring to their next project are not.
 
-This distinction becomes clearer when we revisit the P&G experiment. AI helped professionals produce solutions beyond their original areas of expertise. But did the boundaries of their expertise actually expand, or only the boundaries of what they could produce?
+The P&G experiment raises a similar question. AI helped professionals produce solutions beyond their original areas of expertise. But did the boundaries of their expertise actually expand, or only the boundaries of what they could produce?
 
 Bastani et al. (2025) demonstrated why this distinction matters. In a mathematics experiment, students using a conventional GPT-4 interface performed 48% better during practice but scored 17% lower than the control group when AI assistance was removed. A tutoring interface designed around learning largely mitigated the negative effect.
 
-This matters beyond education. Work is also how people develop expertise. Researchers acquire scientific judgment through failed experiments; programmers develop intuition through debugging. To borrow an analogy from machine learning: **AI is changing the training distribution of human intelligence.**
+The implications extend beyond education. Work is also how people develop expertise. Researchers acquire scientific judgment through failed experiments; programmers develop intuition through debugging. To borrow an analogy from machine learning: AI is changing the training distribution of human intelligence.
 
 An organization could improve its immediate productivity while weakening the process through which its next generation of experts develops. The question is not whether we should preserve every task humans have traditionally performed, but which experiences are necessary to develop the capabilities future work will require.
 
@@ -64,19 +62,19 @@ I think we need to evaluate human–AI collaboration along three dimensions:
 - **Discovery:** What valuable ideas and opportunities emerge through their interaction?
 - **Development:** How does collaboration change the capabilities people bring to future work?
 
-These dimensions need not improve together. Bastani et al. showed that better immediate performance can coexist with weaker independent performance afterward.
+These dimensions need not improve together. Higher productivity does not necessarily lead to greater expertise, and developing expertise can require time that might otherwise be spent maximizing immediate output.
 
-There is also a distinction between individual and collective outcomes. Hosanagar and Ahn found that greater AI involvement encouraged individuals to explore beyond their personal experiences while reducing creative diversity across participants. Human creative input helped mitigate this effect. What benefits an individual may not necessarily benefit an organization or society in the same way.
+We also need to distinguish individual from collective outcomes. Hosanagar and Ahn found that greater AI involvement encouraged individuals to explore beyond their personal experiences while reducing creative diversity across participants. Human creative input helped mitigate this effect. An interaction that expands one person's creative possibilities does not necessarily expand the range of possibilities explored by an entire organization.
 
-Measuring discovery presents a particularly difficult problem. Rather than evaluating only the final answer, we could examine how questions evolve during an interaction, which alternatives are explored, and whether the resulting ideas represent meaningful conceptual advances. Measuring development would require looking beyond the interaction itself to what people subsequently understand and can do.
+Evaluating collaboration therefore requires looking beyond the final answer. To understand discovery, we could examine how questions evolve during an interaction, which alternatives are explored, and whether new ideas represent meaningful conceptual advances. To understand development, we need to examine what people subsequently understand and can do, rather than only what they accomplish with AI assistance.
 
-These considerations have implications for model training, AI applications, and organizational design. Two companies with access to identical models could develop very different capacities for innovation depending on how they structure human participation, knowledge exchange, and intellectual exploration.
+For AI deployment, this means that model selection is only part of the design problem. Equally important is how human and machine intelligence are brought together at different stages of work. Two organizations using identical models could achieve very different results, not because one has access to more intelligence, but because one has learned to organize that intelligence more effectively.
 
-As AI becomes more capable, I think we should be asking a question that receives far less attention than model performance:
+Alongside efforts to build increasingly capable models, I think we should devote comparable attention to a different research question:
 
-**Under what conditions can human and artificial intelligence, working together, create more value than either could independently — and continue to increase that value over time?**
+**Under what conditions, and through what forms of collaboration, can humans and AI create more value together than either could alone — not only in what they accomplish today, but in what they become capable of accomplishing tomorrow?**
 
----
+* * *
 
 ### Selected reading
 
