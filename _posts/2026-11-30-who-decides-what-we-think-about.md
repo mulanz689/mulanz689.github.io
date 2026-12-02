@@ -5,6 +5,13 @@ date: 2026-11-30
 description: "Rethinking the future of human–AI collaboration."
 ---
 
+<figure>
+  <img src="{{ '/assets/research-notes-intelligent-work.webp' | relative_url }}"
+       alt="A four-panel research comic titled 'From Intelligent Machines to Intelligent Work': a researcher confronts a powerful AI that does not create breakthroughs on its own; the researcher and a robot combine human intuition with scientific knowledge; improved practice performance is contrasted with weaker final-exam performance; and the pair water a tree labelled Performance, Discovery, and Development."
+       width="1920" height="1280" loading="eager">
+  <figcaption>From intelligent machines to intelligent work: intelligence, synergy, development, and sustained value creation.</figcaption>
+</figure>
+
 LLMs are becoming increasingly capable of reasoning, coding, scientific analysis, and creative generation. Yet much of the excitement surrounding AI rests on an implicit assumption: as models become more intelligent, their potential will naturally translate into greater human value.
 
 Imagine an organization with access to the most capable AI models in the world. Would it necessarily become the most innovative organization in its industry? Its success would still depend on the problems it pursues, the decisions it makes, and how effectively its people work with AI. Building intelligence and realizing its value are two different challenges. I think the second deserves considerably more attention.
