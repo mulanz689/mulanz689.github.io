@@ -3,7 +3,6 @@ layout: post
 title: "From Intelligent Machines to Intelligent Work"
 date: 2026-11-30
 description: "Rethinking the future of human–AI collaboration."
-eyebrow: "Research Stories"
 ---
 
 LLMs are becoming increasingly capable of reasoning, coding, scientific analysis, and creative generation. Yet much of the excitement surrounding AI rests on an implicit assumption: as models become more intelligent, their potential will naturally translate into greater human value.
