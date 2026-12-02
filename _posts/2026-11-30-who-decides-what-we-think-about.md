@@ -1,90 +1,84 @@
 ---
 layout: post
-title: "Who Decides What We Think About?"
+title: "From Intelligent Machines to Intelligent Work"
 date: 2026-11-30
-description: "Some thoughts on human–AI collaboration."
+description: "Rethinking the future of human–AI collaboration."
 eyebrow: "Research Stories"
 ---
 
-<figure>
-  <img src="{{ '/assets/research-stories-who-decides.webp' | relative_url }}"
-       alt="A four-panel strip under the masthead &quot;RESEARCH COMICS&quot; and the headline &quot;WHO DECIDES WHAT WE THINK ABOUT?&quot;: a schoolgirl writing at a desk beside a smiling tin robot, the blackboard behind them reading &quot;algebra practice&quot; and &quot;2x + 4 = 12&quot; and two papers lying in front of her marked &quot;PRACTICE WORKSHEET&quot; with a green &quot;+48%&quot; over rows of ticks and &quot;EXAM - NO ROBOT&quot; with a red &quot;-17%&quot; over rows of crosses, captioned &quot;Practice: 48% better. Exam without AI: 17% worse.&quot;; three writers at typewriter desks each holding up a near-identical sheet headed &quot;SHORT STORY&quot;, small robots seated at the keyboards beside them, captioned &quot;Everyone more creative. Everyone more alike.&quot;; a tall robot standing over an office desk heaped with pages stamped &quot;APPROVED&quot; in red while a tired man rests his chin on his hand next to the rubber stamp, a wall calendar reading &quot;1955&quot; behind him, captioned &quot;The human stayed in the loop. The loop did the thinking.&quot;; and a woman in glasses gazing up at a glowing question mark she holds aloft, beside a machine labelled &quot;ANSWER-DISPENSER &middot; MODEL 9&quot; extruding a thick stack of pages headed &quot;READY-MADE ANSWERS&quot;, captioned &quot;Don't just solve my problems. Help me imagine new ones.&quot;"
-       width="1920" height="1280" loading="eager">
-  <figcaption>The four findings behind this essay. In the first panel, the 48% and 17% figures come from a conventional chatbot interface; a more carefully designed tutoring interface largely removed the negative effect. Illustration for Research Stories.</figcaption>
-</figure>
+LLMs are becoming increasingly capable of reasoning, coding, scientific analysis, and creative generation. Yet much of the excitement surrounding AI rests on an implicit assumption: as models become more intelligent, their potential will naturally translate into greater human value.
 
-This essay grew out of a discussion about AI detection. The original question was whether we could distinguish human intellectual contributions from those of AI. If two people produce equally impressive work with AI assistance, what can we infer about what either of them actually understands?
+Imagine an organization with access to the most capable AI models in the world. Would it necessarily become the most innovative organization in its industry? Its success would still depend on the problems it pursues, the decisions it makes, and how effectively its people work with AI. Building intelligence and realizing its value are two different challenges. I think the second deserves considerably more attention.
 
-But separating their contributions assumes that the intellectual value of collaboration can be attributed to one participant or the other. What about ideas that emerge through interaction, which neither might have reached independently?
+## Beyond individual intelligence
 
-The discussion itself had shifted from how we measure human intelligence to how interacting with AI changes human thinking.
+A 2024 meta-analysis by Vaccaro, Almaatouq, and Malone found that human–AI teams generally outperformed humans working alone but, on average, performed worse than the stronger of the human or AI working independently. Creative tasks showed evidence of synergy, while decision-making tasks tended to show losses. Combining two sources of intelligence does not guarantee a more intelligent system.
+
+Even the performance of a language model depends on the conditions under which it reasons. Gupta et al. (2026) showed that reorganizing information without changing the underlying problem could substantially affect model accuracy. One contribution humans make to collaborative work, therefore, is shaping the conditions under which AI exercises its capabilities.
+
+There is also evidence that AI can change the boundaries of human expertise in practice. In a field experiment involving 791 professionals at Procter & Gamble, Dell’Acqua et al. (2026) found that individuals working with AI could match the performance of conventional human teams. AI also helped professionals bridge disciplinary boundaries: employees with commercial backgrounds produced more technically informed proposals, while those with technical backgrounds incorporated more commercial considerations.
+
+What interests me is how far this complementarity can go. Consider a researcher with a bold intuition but insufficient knowledge to assess its scientific potential. AI can connect that intuition to existing theories, identify relevant evidence, and help develop it into a testable research question. The researcher, in turn, can challenge speculative connections, introduce practical constraints, and direct the model's attention toward the most consequential uncertainties.
+
+Such interactions could deepen the researcher's understanding while providing the model with the context and feedback needed to reason more effectively. The research question is whether, and under what conditions, this reciprocal process produces ideas of greater value than either participant could generate independently.
+
+Most AI benchmarks begin with a predefined problem. Scientific discovery often begins with something less structured: an intuition, an unexpected observation, a failed experiment, or an unexplained contradiction. Recognizing the opportunity within these events is itself an intellectual achievement. In open-ended collaboration, the problem can be as important an outcome as the solution.
+
+## What makes AI a good cognitive partner?
+
+This perspective raises a question about alignment. An AI system can faithfully follow human instructions without being an effective intellectual partner. In research, I would want a model that understands my intentions but can also recognize weaknesses in my reasoning, introduce unfamiliar perspectives, and help develop ideas that I have not yet fully articulated.
+
+Hosanagar and Ahn (2026) offer an example of why the nature of human participation matters. In their creative writing experiment, arrangements in which AI led the creative process and humans primarily approved or rejected its work produced lower-quality stories and less collective creative diversity than arrangements preserving greater human creative involvement.
+
+Giving humans final approval is not sufficient to capture the value of human intelligence. At the same time, an AI that readily agrees with its human partner risks reinforcing existing assumptions. Research on sycophancy has already shown that language models can favor agreement with users over truthful responses (Sharma et al., 2024).
+
+The challenge is to determine when agreement, independent analysis, or constructive disagreement contributes most to the shared objective. This depends on the task, the available evidence, and what each participant brings to the interaction. I see this as an additional design objective for collaborative AI, beyond following instructions and respecting human constraints.
+
+A good cognitive partner should help us make better use of what we know while exposing us to possibilities we would otherwise overlook.
 
 ## Work is also training
 
-In language model research, identical outputs can arise from different underlying computational processes. There is a parallel in human–AI collaboration: two researchers might produce equally good papers with AI assistance, but one comes away with a substantially different understanding of the subject while the other does not.
+Two researchers might produce equally impressive papers with AI assistance, yet one develops a substantially deeper understanding of the subject while the other does not. Their outputs are comparable; the capabilities they bring to their next project are not.
 
-Bastani et al. (2025) observed something similar in a high school mathematics experiment. Students using a conventional GPT-4 interface performed 48% better during practice but scored 17% lower than the control group when AI assistance was removed. A more carefully designed tutoring interface largely mitigated the negative effect.
+This distinction becomes clearer when we revisit the P&G experiment. AI helped professionals produce solutions beyond their original areas of expertise. But did the boundaries of their expertise actually expand, or only the boundaries of what they could produce?
 
-The implications extend beyond education. We tend to think of work as a means of production, but it is also how people develop expertise. A programmer learns through debugging. A researcher develops judgment through failed experiments.
+Bastani et al. (2025) demonstrated why this distinction matters. In a mathematics experiment, students using a conventional GPT-4 interface performed 48% better during practice but scored 17% lower than the control group when AI assistance was removed. A tutoring interface designed around learning largely mitigated the negative effect.
 
-To borrow an analogy from machine learning: AI is changing the training distribution of human intelligence.
+This matters beyond education. Work is also how people develop expertise. Researchers acquire scientific judgment through failed experiments; programmers develop intuition through debugging. To borrow an analogy from machine learning: **AI is changing the training distribution of human intelligence.**
 
-If junior employees can produce work at the level of experienced professionals by delegating difficult cognitive tasks to AI, how will they eventually acquire the judgment of those professionals? We need to distinguish between the activities worth automating and the experiences worth having.
+An organization could improve its immediate productivity while weakening the process through which its next generation of experts develops. The question is not whether we should preserve every task humans have traditionally performed, but which experiences are necessary to develop the capabilities future work will require.
 
-## When different ways of thinking meet
+## Designing intelligent work
 
-Sometimes the most valuable response from AI is not the best answer to a question, but an answer that leads to a new question.
+Even within a single research project, the most effective working relationship can change. Reviewing hundreds of documents may benefit from delegation; interpreting an unexpected result may require sustained dialogue; developing a new research direction calls for exploration and criticism. There is little reason to assume that the same interaction pattern is optimal for all three.
 
-Human thinking is shaped by experience, culture, and disciplinary training. Language models have different constraints. An unexpected analogy or even a flawed explanation can trigger a productive line of reasoning. The intellectual value of an AI response lies partly in the thinking it provokes.
+I think we need to evaluate human–AI collaboration along three dimensions:
 
-The influence also runs in the other direction. Gupta et al. (2026) found that changes in how information is presented can substantially affect language models' reasoning performance, even when the underlying problem remains unchanged. This suggests that human–AI collaboration is not simply a combination of two fixed sets of capabilities. How we interact with AI affects its performance, just as its responses can affect how we think. The interaction itself deserves to be studied.
+- **Performance:** What can humans and AI accomplish together?
+- **Discovery:** What valuable ideas and opportunities emerge through their interaction?
+- **Development:** How does collaboration change the capabilities people bring to future work?
 
-But there is a catch. Doshi and Hauser (2024) found that AI assistance improved the evaluated creativity of individual short stories while making stories more similar across writers.
+These dimensions need not improve together. Bastani et al. showed that better immediate performance can coexist with weaker independent performance afterward.
 
-Padmakumar and He (2024) found a more specific effect: writing with InstructGPT significantly reduced content diversity, whereas writing with the base GPT-3 model did not produce a statistically significant reduction. The increased similarity came primarily from the model's contributions.
+There is also a distinction between individual and collective outcomes. Hosanagar and Ahn found that greater AI involvement encouraged individuals to explore beyond their personal experiences while reducing creative diversity across participants. Human creative input helped mitigate this effect. What benefits an individual may not necessarily benefit an organization or society in the same way.
 
-This raises a question about how model training shapes the intellectual diversity of human–AI collaboration.
+Measuring discovery presents a particularly difficult problem. Rather than evaluating only the final answer, we could examine how questions evolve during an interaction, which alternatives are explored, and whether the resulting ideas represent meaningful conceptual advances. Measuring development would require looking beyond the interaction itself to what people subsequently understand and can do.
 
-More homogeneous writing does not necessarily mean more homogeneous thinking. What remains unclear is whether prolonged interaction with similar models eventually changes the ideas people generate independently.
+These considerations have implications for model training, AI applications, and organizational design. Two companies with access to identical models could develop very different capacities for innovation depending on how they structure human participation, knowledge exchange, and intellectual exploration.
 
-Differences between human and machine thinking could be a valuable source of creativity. If interacting with AI gradually reduces those differences, we might lose some of the very qualities that make collaboration valuable.
+As AI becomes more capable, I think we should be asking a question that receives far less attention than model performance:
 
-## Who decides what is worth thinking about?
+**Under what conditions can human and artificial intelligence, working together, create more value than either could independently — and continue to increase that value over time?**
 
-I find it useful to distinguish three activities in intellectual work:
-
-- **Problem solving:** finding an answer to a question.
-- **Problem framing:** deciding what kind of problem we are facing.
-- **Problem formation:** deciding which questions deserve attention in the first place.
-
-Most AI benchmarks begin with a predefined problem. Much of scientific discovery, however, consists of realizing that the original problem was incorrectly formulated. The ability to identify a worthwhile question can be more valuable than the ability to answer it.
-
-As AI becomes involved in open-ended intellectual work, it also becomes involved in shaping which questions receive attention. A researcher can evaluate the hypotheses an AI presents, but what about the hypotheses they never thought to consider?
-
-This is where decision authority differs from epistemic agency: the ability to direct one's own inquiry and judgment.
-
-In a creative writing experiment, Hosanagar and Ahn (2026) examined a collaboration design called Human Confirmation. AI led the creative process, while humans primarily approved or rejected its work. Despite retaining final approval, these participants produced lower-quality stories than those in arrangements preserving greater human creative involvement.
-
-Keeping a human in the loop tells us relatively little about what that human is actually doing within the loop.
-
-## Rethinking successful collaboration
-
-Most AI evaluations treat the problem as an input and the solution as an output. In open-ended collaboration, the problem itself can be an outcome of the interaction.
-
-I would like to see more attention paid to how questions evolve during human–AI conversations, how assumptions are challenged, and what understanding remains when the interaction ends. Output quality, intellectual exploration, and human cognitive development need not improve together.
-
-This has implications for the future of work. Designing an AI system increasingly means designing part of the environment in which people develop their knowledge, judgment, and imagination.
-
-A model optimized to anticipate what I want is not necessarily the model that will help me discover something I did not know to ask for.
-
-Rather than asking only how intelligent AI systems can become, we should also ask how the interaction between humans and AI shapes the cognitive capabilities of both.
-
-* * *
+---
 
 ### Selected reading
 
+- Vaccaro et al. (2024). [When combinations of humans and AI are useful: A systematic review and meta-analysis](https://doi.org/10.1038/s41562-024-02024-1). *Nature Human Behaviour*.
+- Gupta et al. (2026). [Extraneous Cognitive Load in Large Language Models](https://arxiv.org/abs/2611.33197).
+- Dell’Acqua et al. (2026). [The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork](https://doi.org/10.1287/orsc.2025.20702). *Organization Science*.
+- Hosanagar & Ahn (2026). [Designing human and generative AI collaboration](https://doi.org/10.1093/pnasnexus/pgag353). *PNAS Nexus*.
+- Sharma et al. (2024). [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548). *ICLR*.
 - Bastani et al. (2025). [Generative AI without guardrails can harm learning](https://doi.org/10.1073/pnas.2422633122). *PNAS*.
-- Gupta, A., Liu, S., &amp; Zou, J. (2026). [Extraneous Cognitive Load in Large Language Models](https://arxiv.org/abs/2611.33197). *NeurIPS 2026*.
-- Doshi &amp; Hauser (2024). [Generative AI enhances individual creativity but reduces the collective diversity of novel content](https://doi.org/10.1126/sciadv.adn5290). *Science Advances*.
-- Padmakumar &amp; He (2024). [Does Writing with Language Models Reduce Content Diversity?](https://arxiv.org/abs/2309.05196). *ICLR*.
-- Hosanagar &amp; Ahn (2026). [Designing human and generative AI collaboration: Trade-offs in productivity, satisfaction, and creative diversity](https://academic.oup.com/pnasnexus/article/5/11/pgag353/9025436). *PNAS Nexus*.
+
+*This essay explores open research questions. Its ideas were developed through human–AI discussion.*
